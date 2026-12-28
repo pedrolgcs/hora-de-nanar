@@ -5,6 +5,7 @@ import Fastify from 'fastify';
 import fastifyStatic from '@fastify/static';
 
 import { routes } from './routes';
+import { errorhandler } from './error-handler';
 
 export function buildApp() {
   const app = Fastify();
@@ -15,6 +16,8 @@ export function buildApp() {
   });
 
   app.register(routes);
+
+  app.setErrorHandler(errorhandler)
 
   return app;
 }
