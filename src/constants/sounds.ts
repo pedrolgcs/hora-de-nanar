@@ -1,9 +1,9 @@
-import { env } from "@/env";
+import { env } from '@/env'
 
 const sound = (name: string, file: string) => ({
   name,
   url: `${env.AUDIO_BASE_URL}/${file}`,
-});
+})
 
 export const SOUNDS = {
   white_noise: sound('ruído branco', 'white-noise.mp3'),
@@ -17,4 +17,4 @@ export const SOUNDS = {
   forest: sound('floresta', 'forest.mp3'),
   waterfall: sound('cachoeira', 'waterfall.mp3'),
   storm: sound('tempestade', 'storm.mp3'),
-};
+} as const

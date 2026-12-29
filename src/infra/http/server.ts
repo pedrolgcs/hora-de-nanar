@@ -1,14 +1,17 @@
 import 'dotenv/config'
 
-import { env } from '@/env';
+import { env } from '@/env'
 
-import { buildApp } from './app';
+import { buildApp } from './app'
 
-const app = buildApp();
+const app = buildApp()
 
-app.listen({ port: env.PORT, host: '0.0.0.0' }).then(() => {
-  console.log(`🚀 HTTP Server running on port ${env.PORT}`)
-}).catch((error) => {
-  app.log.error(error);
-  process.exit(1);
-});
+app
+  .listen({ port: env.PORT, host: '0.0.0.0' })
+  .then(() => {
+    console.log(`🚀 HTTP Server running on port ${env.PORT}`)
+  })
+  .catch((error) => {
+    app.log.error(error)
+    process.exit(1)
+  })

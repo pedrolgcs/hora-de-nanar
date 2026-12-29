@@ -1,4 +1,4 @@
-import Alexa, { type RequestHandler } from 'ask-sdk-core';
+import Alexa, { type RequestHandler } from 'ask-sdk-core'
 
 export const LaunchRequestHandler: RequestHandler = {
   canHandle: ({ requestEnvelope }) =>
@@ -6,7 +6,9 @@ export const LaunchRequestHandler: RequestHandler = {
 
   handle: ({ responseBuilder }) =>
     responseBuilder
-      .speak('Olá! Bem-vindo ao Hora de Nanar. Qual som você gostaria de ouvir? Posso listar os sons disponíveis.')
+      .speak(
+        'Olá! Bem-vindo ao Hora de Nanar. Qual som você gostaria de ouvir? Posso listar os sons disponíveis.',
+      )
       .reprompt('Você pode dizer: quais sons estão disponíveis.')
       .getResponse(),
-};
+}

@@ -1,4 +1,4 @@
-import Alexa, { type RequestHandler } from 'ask-sdk-core';
+import Alexa, { type RequestHandler } from 'ask-sdk-core'
 
 export const SessionEndedRequestHandler: RequestHandler = {
   canHandle: ({ requestEnvelope }) =>
@@ -6,4 +6,4 @@ export const SessionEndedRequestHandler: RequestHandler = {
 
   // A Alexa não aceita fala em resposta a este request.
   handle: ({ responseBuilder }) => responseBuilder.getResponse(),
-};
+}
