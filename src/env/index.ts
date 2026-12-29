@@ -2,7 +2,8 @@ import { z } from 'zod'
 
 export const envSchema = z.object({
   PORT: z.coerce.number().default(3333),
-  ALEXA_SKILL_ID: z.string()
+  ALEXA_SKILL_ID: z.string(),
+  AUDIO_BASE_URL: z.string()
 })
 
 export const env = envSchema.parse(process.env)
