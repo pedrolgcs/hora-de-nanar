@@ -28,7 +28,7 @@ export const PlaySoundIntentHandler: RequestHandler = {
     if (!slot?.value) {
       return input.responseBuilder
         .speak('Qual som você quer ouvir?')
-        .reprompt('Você pode dizer: tocar chuva.')
+        .reprompt('Você pode dizer: tocar útero materno.')
         .getResponse()
     }
 
